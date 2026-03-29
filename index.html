@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ポートフォリオサイト" />
+    <title>K.Matsuzaki | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="#">K.M.</a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="メニューを開く">
+          <span class="nav-toggle-label__bar"></span>
+          <span class="nav-toggle-label__bar"></span>
+          <span class="nav-toggle-label__bar"></span>
+        </label>
+
+        <nav class="nav" aria-label="主要ナビゲーション">
+          <ul class="nav__list">
+            <li><a href="#about">プロフィール</a></li>
+            <li><a href="#skills">スキル</a></li>
+            <li><a href="#works">作品</a></li>
+            <li><a href="#contact">連絡先</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">Portfolio / 2026</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="hero__name" lang="en">K.Matsuzaki</span>
+            <span class="hero__role">Web とデザインのあいだをつなぐ</span>
+          </h1>
+          <p class="hero__lead">
+            使いやすさと見た目のバランスを大切にしながら、静的サイトから小規模アプリまで、丁寧に作り込みます。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#works">作品を見る</a>
+            <a class="btn btn--ghost" href="#contact">連絡する</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--about" aria-labelledby="about-title">
+        <div class="container">
+          <h2 id="about-title" class="section__title">
+            <span class="section__label" lang="en" aria-hidden="true">Profile</span>
+            <span class="section__title-text">プロフィール</span>
+          </h2>
+          <div class="about__grid">
+            <div class="about__photo" role="img" aria-label="プロフィール画像（プレースホルダー）">
+              <span class="about__photo-placeholder">Photo</span>
+            </div>
+            <div class="about__text">
+              <p>
+                ここに自己紹介文を書きます。経歴・得意分野・現在の関心ごと、仕事に対する姿勢など、訪問者があなたを理解しやすいように 2〜4
+                文程度でまとめるとよいです。
+              </p>
+              <p>
+                画像は <code class="inline-code">img</code> タグに差し替えるか、CSS の
+                <code class="inline-code">background-image</code> で指定してください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--skills" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 id="skills-title" class="section__title">
+            <span class="section__label" lang="en" aria-hidden="true">Skills</span>
+            <span class="section__title-text">スキル</span>
+          </h2>
+          <ul class="skill-list">
+            <li class="skill-list__item">
+              <span class="skill-list__name">HTML / CSS</span>
+              <span class="skill-list__desc">セマンティックなマークアップとレスポンシブレイアウト</span>
+            </li>
+            <li class="skill-list__item">
+              <span class="skill-list__name">デザイン</span>
+              <span class="skill-list__desc">タイポグラフィと余白を意識した UI</span>
+            </li>
+            <li class="skill-list__item">
+              <span class="skill-list__name">ツール</span>
+              <span class="skill-list__desc">Git、エディタ、デザインツール（例を追記）</span>
+            </li>
+            <li class="skill-list__item">
+              <span class="skill-list__name">その他</span>
+              <span class="skill-list__desc">学習中の技術や資格があればここに</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="works" class="section section--works" aria-labelledby="works-title">
+        <div class="container">
+          <h2 id="works-title" class="section__title">
+            <span class="section__label" lang="en" aria-hidden="true">Works</span>
+            <span class="section__title-text">作品</span>
+          </h2>
+          <div class="works-grid">
+            <article class="work-card">
+              <div class="work-card__thumb" aria-hidden="true"></div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">プロジェクト名 01</h3>
+                <p class="work-card__meta">HTML · CSS</p>
+                <p class="work-card__desc">
+                  概要と担当範囲を短く。デモやリポジトリへのリンクを下に置けます。
+                </p>
+                <a class="work-card__link" href="#">詳細を見る →</a>
+              </div>
+            </article>
+            <article class="work-card">
+              <div class="work-card__thumb work-card__thumb--b" aria-hidden="true"></div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">プロジェクト名 02</h3>
+                <p class="work-card__meta">ランディングページ</p>
+                <p class="work-card__desc">
+                  実績が増えたらカードを複製して並べ替えてください。
+                </p>
+                <a class="work-card__link" href="#">詳細を見る →</a>
+              </div>
+            </article>
+            <article class="work-card">
+              <div class="work-card__thumb work-card__thumb--c" aria-hidden="true"></div>
+              <div class="work-card__body">
+                <h3 class="work-card__title">プロジェクト名 03</h3>
+                <p class="work-card__meta">個人開発</p>
+                <p class="work-card__desc">
+                  サムネイルは背景画像またはスクリーンショットに差し替え可能です。
+                </p>
+                <a class="work-card__link" href="#">詳細を見る →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact" aria-labelledby="contact-title">
+        <div class="container container--narrow">
+          <h2 id="contact-title" class="section__title">
+            <span class="section__label" lang="en" aria-hidden="true">Contact</span>
+            <span class="section__title-text">連絡先</span>
+          </h2>
+          <p class="contact__lead">
+            お仕事のご相談やコラボのご連絡は、下記からどうぞ。（メールアドレスは実際のものに書き換えてください）
+          </p>
+          <ul class="contact__list">
+            <li>
+              <span class="contact__label">Email</span>
+              <a class="contact__value" href="mailto:hello@example.com">hello@example.com</a>
+            </li>
+            <li>
+              <span class="contact__label">GitHub</span>
+              <a class="contact__value" href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                >github.com/yourname</a
+              >
+            </li>
+            <li>
+              <span class="contact__label">X (Twitter)</span>
+              <a class="contact__value" href="https://twitter.com/" target="_blank" rel="noopener noreferrer"
+                >@your_handle</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__copy">© 2026 K.Matsuzaki. All rights reserved.</p>
+        <a class="site-footer__top" href="#">ページ上部へ</a>
+      </div>
+    </footer>
+  </body>
+</html>
